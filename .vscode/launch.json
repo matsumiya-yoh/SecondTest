@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": ".NET Core Launch (console)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            // 実行するファイルを MagicCalc.dll に指定！
+            "program": "${workspaceFolder}/bin/Debug/net10.0/SecondTest.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            // 入力できるように ターミナル を使う設定！
+            "console": "integratedTerminal",
+            "stopAtEntry": false
+        }
+    ]
+}
